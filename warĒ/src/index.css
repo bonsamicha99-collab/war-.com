@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+/* warĒ polish pass: make the demo feel cleaner and make dark mode affect the full app. */
+html, body, #root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #f8f7f3;
+}
+
+button, input, textarea, select {
+  font: inherit;
+}
+
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+img {
+  max-width: 100%;
+}
+
+html.dark body {
+  background: #09090b;
+  color: #f4f4f5;
+}
+
+html.dark [class*="bg-[#f8f7f3]"] {
+  background-color: #09090b !important;
+}
+
+html.dark [class*="bg-white"] {
+  background-color: #18181b !important;
+  color: #f4f4f5 !important;
+}
+
+html.dark [class*="bg-zinc-50"],
+html.dark [class*="bg-zinc-100"] {
+  background-color: #27272a !important;
+  color: #f4f4f5 !important;
+}
+
+html.dark [class*="border-zinc-100"],
+html.dark [class*="border-zinc-200"],
+html.dark [class*="border-black/5"],
+html.dark [class*="border-black/8"] {
+  border-color: rgba(255, 255, 255, 0.12) !important;
+}
+
+html.dark [class*="text-zinc-900"],
+html.dark [class*="text-zinc-800"],
+html.dark [class*="text-zinc-700"] {
+  color: #f4f4f5 !important;
+}
+
+html.dark [class*="text-zinc-500"],
+html.dark [class*="text-zinc-400"],
+html.dark [class*="text-zinc-300"] {
+  color: #a1a1aa !important;
+}
+
+html.dark input,
+html.dark textarea,
+html.dark select {
+  color: #f4f4f5;
+  background-color: transparent;
+}
+
+html.dark input::placeholder,
+html.dark textarea::placeholder {
+  color: #71717a;
+}
+
+html.dark .shadow-lg,
+html.dark .shadow-2xl {
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.55) !important;
+}
